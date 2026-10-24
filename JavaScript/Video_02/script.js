@@ -26,9 +26,10 @@ let z = 3.55;
 const p = true;
 let q = undefined;
 let r  = null;
+let s = isNaN;  // isNaN function returns true if the arguments is not a number otherwise it is false.
 
-console.log(x, y, z, p , q, r)
-console.log(typeof x, typeof y, typeof z, typeof p , typeof q, typeof r)
+console.log(x, y, z, p , q, r,s)
+console.log(typeof x, typeof y, typeof z, typeof p , typeof q, typeof r, typeof s)
 
 
 // CREATING OBJECT KEYWORD
